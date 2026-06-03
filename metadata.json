@@ -1,0 +1,6 @@
+{
+  "name": "รวมทัวร์โดดร่ม",
+  "description": "ศูนย์รวมเส้นทางนักแข่งโปรลีกเกม Free Fire ยกระดับจากผู้เล่นทั่วไปสู่ระดับโปร พร้อมระบบวิเคราะห์ช่วยเหลือโดย AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
